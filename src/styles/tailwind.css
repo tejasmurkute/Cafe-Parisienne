@@ -1,0 +1,26 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+@theme {
+  --font-family-display: 'Playfair Display', serif;
+  --font-family-elegant: 'Cormorant Garamond', serif;
+  --font-family-sans: 'Inter', sans-serif;
+  
+  --color-gold-50: #fdfbf7;
+  --color-gold-100: #f9f3e8;
+  --color-gold-200: #f3e6d1;
+  --color-gold-300: #e8d4b0;
+  --color-gold-400: #dbb984;
+  --color-gold-500: #c99d5e;
+  --color-gold-600: #b08043;
+  --color-gold-700: #8f6635;
+  --color-gold-800: #6e4d2a;
+  --color-gold-900: #4a3420;
+  
+  --color-cream-50: #fefdfb;
+  --color-cream-100: #fdf9f4;
+  --color-cream-200: #faf3e9;
+  --color-cream-300: #f5ebdb;
+}
