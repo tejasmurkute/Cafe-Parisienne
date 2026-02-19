@@ -1,7 +1,7 @@
 
   # Cafe Parisienne Website
 
-  This is a code bundle for Cafe Parisienne Website. The original project is available at https://www.figma.com/design/pAWzDWytXXZgRJNdyHIhsJ/Cafe-Parisienne-Website.
+  This is a code bundle for Cafe Parisienne Website. The original project is available at 
 
   ## Running the code
 
