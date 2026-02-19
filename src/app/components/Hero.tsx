@@ -1,6 +1,6 @@
 import { motion } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
-import heroImage from 'figma:asset/06be9310e9a89c45c9d84c48eb483c231b6bb339.png';
+import heroImage from '../../assets/06be9310e9a89c45c9d84c48eb483c231b6bb339.png';
 
 export function Hero() {
   return (

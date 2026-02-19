@@ -1,10 +1,10 @@
 import { Coffee, Award, Heart } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useEffect, useRef, useState } from 'react';
-import aboutImage from 'asset/e402d6d2762574b4edfd09affa14ecfab5da8e49.png';
-import coffeeImage from 'figma:asset/f892ce3dec2bf8a613b94eed5eaff0472b06c5c6.png';
-import dessertImage from 'figma:asset/989a983e517d8a7ba98b526ee3da24ed17f8d216.png';
-import teaImage from 'figma:asset/97a8c00451cdee41dac098f4a04f207a7ed42e26.png';
+import aboutImage from '../../assets/e402d6d2762574b4edfd09affa14ecfab5da8e49.png';
+import coffeeImage from '../../assets/f892ce3dec2bf8a613b94eed5eaff0472b06c5c6.png';
+import dessertImage from '../../assets/989a983e517d8a7ba98b526ee3da24ed17f8d216.png';
+import teaImage from '../../assets/97a8c00451cdee41dac098f4a04f207a7ed42e26.png';
 
 export function About() {
   const [isVisible, setIsVisible] = useState(false);
